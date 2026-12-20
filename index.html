@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>KI-Beratung, Automatisierung &amp; CI/CD | Dominik Palzer</title>
+  <title>KI-Beratung für Teams | Dominik Palzer</title>
   <meta name="description" content="KI-Beratung für Teams: Konzept und Review statt Dauerberatung. Euer Team setzt um, das Wissen bleibt im Haus. Remote, aus Düsseldorf." />
   <meta name="robots" content="index,follow" />
   <meta name="theme-color" content="#F5F7F7" id="themeColor" />
@@ -13,7 +13,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-  <meta property="og:title" content="KI-Beratung, Automatisierung &amp; CI/CD | Dominik Palzer" />
+  <meta property="og:title" content="KI-Beratung für Teams | Dominik Palzer" />
   <meta property="og:site_name" content="Tegrovio" />
   <meta property="og:description" content="Ich helfe Teams, KI so einzusetzen, dass sie echte Arbeit abnimmt. Konzeption, Empfehlung, Review: euer Team setzt um, das Wissen bleibt im Haus." />
   <meta property="og:image" content="https://www.tegrovio.de/og-tegrovio-1200x630.png" />
@@ -34,7 +34,7 @@
         "@type": "Person",
         "@id": "https://www.tegrovio.de/#person",
         "name": "Dominik Palzer",
-        "jobTitle": "Berater für KI, Automatisierung und CI/CD",
+        "jobTitle": "Berater für KI im Arbeitsalltag",
         "email": "kontakt@tegrovio.de",
         "url": "https://www.tegrovio.de/",
         "image": "https://www.tegrovio.de/images/dominik.jpg",
@@ -46,7 +46,7 @@
         "@type": "ProfessionalService",
         "@id": "https://www.tegrovio.de/#business",
         "name": "Tegrovio",
-        "description": "KI-Beratung, Automatisierung und CI/CD für Teams: Konzeption, Empfehlung und Review, remote.",
+        "description": "KI-Beratung für Teams: Konzeption, Empfehlung und Review, remote.",
         "url": "https://www.tegrovio.de/",
         "email": "kontakt@tegrovio.de",
         "logo": "https://www.tegrovio.de/apple-touch-icon.png",
@@ -369,7 +369,10 @@
       background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 32px;
       display: flex; flex-direction: column; min-width: 0;
     }
-    .field-main { grid-row: span 2; background: var(--feature-bg); color: var(--feature-ink); border-color: var(--feature-bg); padding: 40px; }
+    .fields { grid-template-columns: 1fr; }
+    .field-solo { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .field-solo .questions-label { margin-top: 0; }
+    .field-main { background: var(--feature-bg); color: var(--feature-ink); border-color: var(--feature-bg); padding: 40px; }
     .field h3 { font-size: 24px; }
     .field-main h3 { font-size: clamp(28px, 3vw, 34px); }
     .field .role { font-size: 14px; font-weight: 500; color: var(--muted); margin-top: 6px; }
@@ -392,13 +395,13 @@
     .principles span { display: block; margin-top: 6px; color: var(--muted); font-size: 16.5px; max-width: 30em; }
 
     /* Formate */
-    .formats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+    .formats { display: grid; grid-template-columns: 1fr 1.35fr 1fr; gap: 20px; }
     .fmt {
-      grid-column: span 2; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
+      background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
       padding: 28px; display: flex; flex-direction: column; min-width: 0;
     }
     .fmt-intro { background: var(--tint); border-color: var(--acc-soft); }
-    .fmt-feature { grid-column: span 4; border: 2px solid var(--acc); }
+    .fmt-feature { border: 2px solid var(--acc); }
     .fmt-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
     .fmt h3 { font-size: 22px; }
     .fmt-feature h3 { font-size: 27px; }
@@ -618,10 +621,9 @@
       .portrait-stage { width: min(70%, 340px); order: -1; justify-self: start; }
       .example-grid, .way-grid { grid-template-columns: 1fr; gap: 40px; }
       .fields { grid-template-columns: 1fr; }
-      .field-main { grid-row: auto; }
-      .formats { grid-template-columns: 1fr 1fr; }
-      .fmt { grid-column: span 1; }
-      .fmt-feature { grid-column: span 2; }
+      .field-solo { grid-template-columns: 1fr; gap: 0; }
+      .field-solo .questions-label { margin-top: 26px; }
+      .formats { grid-template-columns: 1fr; }
       .case { grid-template-columns: 1fr; }
       .case-bio > div:first-child { position: static; }
       .fit-grid { grid-template-columns: 1fr 1fr; }
@@ -923,13 +925,16 @@ Ein Agent sieht, was er bauen darf.</span>
       <div class="wrap">
         <div class="block-head">
           <h2 id="fields-title">Womit ich euch helfe</h2>
-          <p>Ein Schwerpunkt: KI im Arbeitsalltag. Dazu Automatisierung und CI/CD als technisches Fundament.</p>
+          <p>Ein Thema: KI im Arbeitsalltag eures Teams.</p>
         </div>
         <div class="fields">
-          <article class="field field-main">
+          <article class="field field-main field-solo">
+            <div>
             <h3>KI-Beratung &amp; Enablement</h3>
             <p class="role">Mein Schwerpunkt</p>
             <p class="desc">Ich zeige, wie ihr LLMs wie Claude oder ChatGPT, Assistenten und Agenten in eure echte Arbeit einbaut: mit dem richtigen Kontext, sinnvollen Workflows und einem Blick auf Kosten und Grenzen.</p>
+            </div>
+            <div>
             <p class="questions-label">Fragen, die danach beantwortet sind</p>
             <ul class="questions">
               <li>Welche Aufgaben kann KI bei euch heute schon übernehmen?</li>
@@ -943,31 +948,7 @@ Ein Agent sieht, was er bauen darf.</span>
               <li>Werkzeuge &amp; Agenten</li>
               <li>Grenzen &amp; Datenschutz</li>
             </ul>
-          </article>
-
-          <article class="field">
-            <h3>Abläufe automatisieren</h3>
-            <p class="role">Automatisierung</p>
-            <p class="desc">Skripte, Workflows und KI-Agenten, die wiederkehrende Arbeit übernehmen. Und zwar so, dass sie zuverlässig laufen und jemand merkt, wenn nicht.</p>
-            <ul class="chips">
-              <li>Skripte</li>
-              <li>Workflows</li>
-              <li>KI-Agenten</li>
-              <li>Monitoring</li>
-            </ul>
-            <p class="field-note">Auch zur Absicherung bestehender Automationen.</p>
-          </article>
-
-          <article class="field">
-            <h3>CI/CD &amp; DevOps</h3>
-            <p class="role">Das technische Fundament</p>
-            <p class="desc">Pipelines, die euch Arbeit abnehmen. Als Review und Konzept, die Umsetzung macht euer Team.</p>
-            <ul class="chips">
-              <li>GitLab CI/CD Pipeline-Reviews</li>
-              <li>Release-Automation</li>
-              <li>Renovate</li>
-              <li>Standards &amp; Templates</li>
-            </ul>
+            </div>
           </article>
         </div>
       </div>
@@ -1027,21 +1008,9 @@ Ein Agent sieht, was er bauen darf.</span>
           </article>
 
           <article class="fmt">
-            <div class="fmt-top"><h3>Analyse &amp; Konzept</h3><span class="price">Fixpreis</span></div>
-            <p class="typical">Für KI-Einsatz, Automatisierung oder Pipelines</p>
-            <p>Ich schaue mir euren Ist-Stand an und spreche mit den Beteiligten. Daraus entstehen ein Zielbild und Empfehlungen, die euer Team direkt umsetzen kann.</p>
-          </article>
-
-          <article class="fmt">
-            <div class="fmt-top"><h3>Review-Termin</h3><span class="price">pauschal</span></div>
-            <p class="typical">Wenn euer Team ein Stück umgesetzt hat</p>
-            <p>Ich prüfe den Umsetzungsstand gegen das Konzept, gebe konkretes Feedback und wir legen die nächsten Prioritäten fest.</p>
-          </article>
-
-          <article class="fmt">
-            <div class="fmt-top"><h3>Konzeptbausteine</h3><span class="price">Fixpreis</span></div>
-            <p class="typical">Einzeln beauftragbar</p>
-            <p>Einzelne Themen gezielt konzipieren: KI-Workflows für ein Team, Kontext- und Token-Strategie, Pipeline-Review, Automationen absichern.</p>
+            <div class="fmt-top"><h3>Konzept &amp; Review</h3><span class="price">Fixpreis je Schritt</span></div>
+            <p class="typical">Wenn KI im Team fest ankommen soll</p>
+            <p>Ich schaue mir euren Ist-Stand an und spreche mit den Beteiligten. Daraus entstehen ein Zielbild und Empfehlungen, die euer Team direkt umsetzen kann. Hat euer Team ein Stück umgesetzt, prüfe ich den Stand gegen das Konzept und wir legen die nächsten Prioritäten fest.</p>
           </article>
         </div>
         <p class="exit-note">

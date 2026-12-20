@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>KI-Beratung, Automatisierung &amp; CI/CD | Dominik Palzer</title>
-  <meta name="description" content="KI-Beratung für Teams: Konzept und Review statt Dauerberatung. Euer Team setzt um, das Wissen bleibt im Haus. Remote, aus Düsseldorf." />
+  <title>KI-Setup und Impulsvortrag für Softwareteams | Tegrovio</title>
+  <meta name="description" content="Impulsvortrag und KI-Setup für Softwareteams, dazu Pipeline- und DevEx-Review. Konzept, Empfehlung und Review von einem Entwickler. Remote, zum Fixpreis." />
   <meta name="robots" content="index,follow" />
   <meta name="theme-color" content="#F6F2EA" />
   <link rel="canonical" href="https://www.tegrovio.de/" />
@@ -13,9 +13,9 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-  <meta property="og:title" content="KI-Beratung, Automatisierung &amp; CI/CD | Dominik Palzer" />
+  <meta property="og:title" content="KI-Setup und Impulsvortrag für Softwareteams | Tegrovio" />
   <meta property="og:site_name" content="Tegrovio" />
-  <meta property="og:description" content="Ich helfe Teams, KI so einzusetzen, dass sie echte Arbeit abnimmt. Konzeption, Empfehlung, Review: euer Team setzt um, das Wissen bleibt im Haus." />
+  <meta property="og:description" content="Ein Vortrag für das ganze Team oder ein KI-Setup als Konzept, mit Review nach vier Wochen. Dazu Pipeline- und DevEx-Review. Euer Team setzt um." />
   <meta property="og:image" content="https://www.tegrovio.de/og-tegrovio-1200x630.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -34,19 +34,19 @@
         "@type": "Person",
         "@id": "https://www.tegrovio.de/#person",
         "name": "Dominik Palzer",
-        "jobTitle": "Berater für KI, Automatisierung und CI/CD",
+        "jobTitle": "Softwareentwickler und Berater für KI im Team, CI/CD und Developer Experience",
         "email": "kontakt@tegrovio.de",
         "url": "https://www.tegrovio.de/",
         "image": "https://www.tegrovio.de/images/dominik.jpg",
         "sameAs": ["https://www.linkedin.com/in/dominik-palzer/"],
         "worksFor": { "@id": "https://www.tegrovio.de/#business" },
-        "knowsAbout": ["Künstliche Intelligenz", "Large Language Models", "KI-Agenten", "Kontext-Engineering", "Automatisierung", "GitLab CI/CD", "DevOps", "Platform Engineering"]
+        "knowsAbout": ["Künstliche Intelligenz", "Large Language Models", "KI-Agenten", "Kontext-Engineering", "Automatisierung", "GitLab CI/CD", "DevOps", "Platform Engineering", "Developer Experience"]
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://www.tegrovio.de/#business",
         "name": "Tegrovio",
-        "description": "KI-Beratung, Automatisierung und CI/CD für Teams: Konzeption, Empfehlung und Review, remote.",
+        "description": "Impulsvortrag und KI-Setup für Softwareteams, Pipeline- und DevEx-Review. Konzeption, Empfehlung und Review, remote.",
         "url": "https://www.tegrovio.de/",
         "email": "kontakt@tegrovio.de",
         "logo": "https://www.tegrovio.de/apple-touch-icon.png",
@@ -128,7 +128,7 @@
   .who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
   .who div { border-top: 2px solid var(--ink); padding-top: 18px; }
   .who h3 { font: 400 1.3rem/1.3 var(--serif); letter-spacing: -.01em; }
-  .who .mono { display: block; margin: 18px 0 6px; text-transform: uppercase; letter-spacing: .08em; }
+  .who .mono { display: block; margin: 18px 0 6px; text-transform: uppercase; letter-spacing: .08em; color: var(--acc); }
   .who p { font-size: .96rem; color: #36342E; }
   .also { margin-top: 22px; font-size: .97rem; color: #36342E; max-width: 40em; }
   .about p { font-size: 1.08rem; max-width: 36em; color: #36342E; }
@@ -148,6 +148,7 @@
   .rung .price b { font-family: var(--serif); font-weight: 400; font-size: 1.7rem; letter-spacing: -.01em; display: block; }
   .rung .price span { font-size: .85rem; color: var(--muted); }
   .rung.main { background: var(--soft); outline: 1px solid var(--line); margin: 0 -24px; padding-left: 24px; padding-right: 24px; }
+  .rung .price b.open { font-size: 1.15rem; }
   .ph { font: 400 .72rem var(--mono); color: #8A5A00; margin-top: 14px; }
 
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
@@ -165,6 +166,7 @@
   .result dt { font-weight: 600; padding-top: 14px; border-top: 1px solid var(--line); margin-top: 14px; }
   .result dt:first-child { border-top: 2px solid var(--ink); margin-top: 0; }
   .result dd { margin: 4px 0 0; color: #36342E; font-size: .96rem; }
+  .result dd.more { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
   .doc { background: var(--sheet); border: 1px solid var(--line); box-shadow: 6px 6px 0 var(--line); padding: 24px 26px; font: 400 .8rem/1.75 var(--mono); white-space: pre-wrap; color: #2B2A26; overflow-x: auto; }
   .doc b { color: #064B4A; font-weight: 400; }
   .doc i { color: var(--muted); font-style: normal; }
@@ -204,6 +206,7 @@
     .me .bottom { grid-column: 1 / -1; margin-top: 18px; }
     .me .mail { display: none; }
     .content { padding: 0 24px; }
+    .sec-head { flex-direction: column; gap: 6px; }
     .content > section, .content > section:first-child { padding: 44px 0; }
     .rung { grid-template-columns: 1fr; gap: 8px; }
     .rung .price { text-align: left; order: 3; margin-top: 8px; }
@@ -224,7 +227,7 @@
       <img src="images/dominik-860.jpg" alt="Porträt von Dominik Palzer" width="860" height="860" fetchpriority="high" decoding="async">
     </picture>
     <p class="name">Dominik Palzer</p>
-    <p class="role">Softwareentwickler. CI/CD, Developer Experience und KI im Team.</p>
+    <p class="role">Softwareentwickler seit 2011. KI im Team, CI/CD und Developer Experience.</p>
     <p class="say">Ihr sprecht mit mir, vom Erstgespräch bis zum Review. Remote, aus Düsseldorf.</p>
     <div class="bottom">
       <a class="btn" href="#kontakt">Erstgespräch anfragen</a>
@@ -234,13 +237,13 @@
 
   <main class="content" id="inhalt">
     <section class="intro">
-      <h1>KI und Automatisierung, die im Alltag hält.</h1>
-      <p>Euer Team hat KI-Zugänge und eine Pipeline, aber beides nimmt euch noch zu wenig Arbeit ab? Ich zeige euch, wie ihr das aufsetzt: mit einem Vortrag für das ganze Team oder einem gemeinsamen Konzept.</p>
-      <p class="sub">Erstgespräch kostenlos, 20 bis 30 Minuten. Preise stehen auf dieser Seite.</p>
+      <h1>KI im Softwareteam, die im Alltag hält.</h1>
+      <p>Euer Softwareteam hat KI-Zugänge und eine Build-Pipeline, aber beides nimmt euch noch zu wenig Arbeit ab? Ich zeige euch, wie ihr das ändert: mit einem Vortrag für das ganze Team oder einem Konzept, das euer Team selbst umsetzt.</p>
+      <p class="sub">Erstgespräch kostenlos, 20 bis 30 Minuten. Vortrag und Setup zum Fixpreis, die Preise stehen unten.</p>
     </section>
 
     <section>
-      <div class="sec-head"><h2>Kommt euch das bekannt vor?</h2></div>
+      <div class="sec-head"><h2>Wo es meistens hakt</h2></div>
       <div class="who">
         <div><h3>„Alle haben einen KI-Zugang, aber jede Person promptet für sich.“</h3><span class="mono">So gehe ich das an</span><p>Eine gemeinsame Kontextdatei und feste Routinen, damit gute Ergebnisse nicht in einem einzelnen Chatfenster bleiben.</p></div>
         <div><h3>„Die KI weiß heute nicht mehr, was wir gestern entschieden haben.“</h3><span class="mono">So gehe ich das an</span><p>Ein Gedächtnis im eigenen Repo, das Entscheidungen und ihre Gründe behält. Schlichtes Markdown, kein neues Werkzeug.</p></div>
@@ -249,14 +252,14 @@
     </section>
 
     <section id="angebot">
-      <div class="sec-head"><h2>Zwei Wege, mit mir zu arbeiten</h2><span class="mono">klein anfangen, dann entscheiden</span></div>
+      <div class="sec-head"><h2>Drei Wege, mit mir zu arbeiten</h2><span class="mono">remote, zum Fixpreis</span></div>
       <div class="ladder">
         <div class="rung">
           <span class="no">01</span>
           <div>
             <h3>KI-Impulsvortrag</h3>
             <p>60 Minuten für das ganze Team, zugeschnitten auf euren Arbeitsalltag. Danach wissen alle, was KI bei euch heute schon kann und wo die Grenzen sind.</p>
-            <ul><li>Grundkonzepte, verständlich erklärt</li><li>Kontext und Tokens gezielt nutzen</li><li>Beispiele aus eurem Alltag</li><li>Grenzen und Datenschutz</li></ul>
+            <ul><li>Grundkonzepte, verständlich erklärt</li><li>Der KI die richtigen Informationen mitgeben</li><li>Beispiele aus eurem Alltag</li><li>Grenzen und Datenschutz</li></ul>
           </div>
           <div class="price"><b>490 €</b><span>remote, mit Fragerunde</span></div>
         </div>
@@ -265,25 +268,32 @@
           <div>
             <h3>KI-Setup für euer Team</h3>
             <p>Ich sehe mir an, wie ihr arbeitet, und konzipiere das Setup passend zu euren Abläufen. Euer Team setzt um, nach vier Wochen prüfe ich den Stand.</p>
-            <ul><li>Bestandsaufnahme im Gespräch</li><li>Konzept als umsetzbares Dokument</li><li>Regeln für Daten und Kosten</li><li>Review nach vier Wochen</li></ul>
+            <ul><li>Bestandsaufnahme im Gespräch</li><li>Konzept als umsetzbares Dokument</li><li>Regeln: welche Daten in die KI dürfen, was es kosten darf</li><li>Review nach vier Wochen</li></ul>
           </div>
           <div class="price"><b>1.450 €</b><span>Fixpreis, vier Wochen</span></div>
         </div>
+        <div class="rung">
+          <span class="no">03</span>
+          <div>
+            <h3>Pipeline- und DevEx-Review</h3>
+            <p>Ich prüfe eure CI/CD-Pipeline und den Weg vom Commit bis zum Release, also die Developer Experience (kurz DevEx). Ihr bekommt priorisierte Empfehlungen, euer Team setzt um.</p>
+            <ul><li>Durchsicht von Pipeline und Abläufen</li><li>Befunde nach Wirkung sortiert</li><li>Empfehlungen als Dokument</li><li>Termin zur Besprechung</li></ul>
+          </div>
+          <div class="price"><b class="open">nach Umfang</b><span>Fixpreis nach dem Erstgespräch</span></div>
+        </div>
       </div>
-      <p class="also"><b>Auch einzeln buchbar:</b> Pipeline- und DevEx-Review. Ich prüfe eure CI/CD-Pipeline und den Weg vom Commit bis zum Release und liefere priorisierte Empfehlungen zum Fixpreis.</p>
       <p class="ph">Alle Preise sind Platzhalter für den Entwurf.</p>
     </section>
 
     <section>
-      <div class="sec-head"><h2>Kein Folienkonzept, sondern Dateien</h2><span class="mono">Auszug aus meinem eigenen Projekt</span></div>
+      <div class="sec-head"><h2>Am Ende stehen Dateien im Repo</h2><span class="mono">Auszug aus meinem eigenen Projekt</span></div>
       <div class="result">
         <dl>
-          <dt>Nur rein, was kein Werkzeug prüft</dt>
-          <dd>Der Kontext bleibt kurz. Die KI liest nur, was sie sonst falsch machen würde.</dd>
-          <dt>Zuständigkeit sichtbar machen</dt>
-          <dd>Jede Aufgabe sagt, wer dran ist: ein Mensch, eine offene Entscheidung oder die KI.</dd>
-          <dt>Kosten messen statt schätzen</dt>
+          <dt>Kurze Regeln statt langer Handbücher</dt>
+          <dd>In die Datei kommt nur, was die KI sonst falsch machen würde. Alles andere prüfen ohnehin eure Werkzeuge.</dd>
+          <dt>Kosten im Blick</dt>
           <dd>Suchen und Umsetzen gehen an günstige Modelle, Architektur an das starke.</dd>
+          <dd class="more">Das ist ein kleiner Ausschnitt. Mehr davon zeige ich im Erstgespräch.</dd>
         </dl>
         <div class="doc"><i>AGENTS.md, gekürzt</i>
 
@@ -293,39 +303,36 @@
 - Features außerhalb des Plans:
   Label „geparkt“, nicht bauen.
 
-<b>## Issues</b>
-- dran: dominik      <i>Gerät, Konto</i>
-- dran: entscheidung <i>Code wartet</i>
-- dran: agent        <i>darf bauen</i>
-
 <b>## Delegation</b>
-- Suchen, Umsetzen: günstiges Modell
-- Architektur:      starkes Modell</div>
+- Suchen, Umsetzen:
+  günstiges Modell
+- Architektur:
+  starkes Modell</div>
       </div>
     </section>
 
     <section>
       <div class="sec-head"><h2>Mein eigenes Setup in Zahlen</h2><span class="mono">Stand Oktober 2026</span></div>
       <div class="nums">
-        <div><b>300+</b><span>Notizen im Team-Gedächtnis, versioniert mit Git</span></div>
+        <div><b>300+</b><span>Notizen im Projektgedächtnis, versioniert mit Git</span></div>
         <div><b>10</b><span>Agenten mit festen Rollen</span></div>
-        <div><b>5×</b><span>mehr Arbeit delegiert, nach drei Wochen gemessen</span></div>
+        <div><b>5×</b><span>mehr Arbeit an Agenten delegiert, nach drei Wochen gemessen</span></div>
       </div>
-      <p class="note">Die Zahlen stammen aus <a href="https://brewmind.app">BrewMind</a>, meiner eigenen App, die ich mit KI-Agenten baue. Was ich empfehle, läuft dort jeden Tag.</p>
+      <p class="note">Die Zahlen stammen aus <a href="https://brewmind.app">BrewMind</a>, meiner eigenen App, die ich mit KI-Agenten baue. Was ich empfehle, läuft dort jeden Tag. Es ist ein Soloprojekt, die Prinzipien übertrage ich auf Teams.</p>
     </section>
 
     <section>
-      <div class="sec-head"><h2>Was dabei herauskam</h2></div>
+      <div class="sec-head"><h2>Bisherige Aufträge</h2></div>
       <div class="log">
-        <div><span class="mono">2026</span><p><b>Automationen abgesichert.</b> Betriebsmodell für fünf Automationen eines mittelständischen Unternehmens. 10 Risiken gefunden, 6 davon hoch, von der Geschäftsführung abgenommen.</p></div>
+        <div><span class="mono">2026</span><p><b>Automationen abgesichert.</b> Betriebskonzept für fünf Automationen eines mittelständischen Unternehmens. 10 Risiken benannt, 6 davon hoch. Die Geschäftsführung hat das Konzept abgenommen.</p></div>
         <div><span class="mono">2026</span><p><b>Impulsvortrag „KI im Arbeitsalltag“.</b> Für ein Softwareunternehmen, im internen Wissensformat.</p></div>
       </div>
     </section>
 
     <section class="about">
       <div class="sec-head"><h2>Wer dahintersteht</h2></div>
-      <p>Ich bin seit 2011 Softwareentwickler. Mein Alltag in der Festanstellung ist das, was ich hier anbiete: CI/CD-Standards für ein ganzes Unternehmen, Plattform und Developer Experience, dazu Code-Reviews für die Frontend- und Backend-Teams.</p>
-      <p>Fast alles davon mache ich inzwischen mit KI-Agenten. Was ich empfehle, habe ich vorher selbst ausprobiert und gemessen. Ich verkaufe keine Lizenzen und bin an keinen Hersteller gebunden.</p>
+      <p>Ich bin seit 2011 Softwareentwickler. In der Festanstellung kümmere ich mich um CI/CD-Standards für ein ganzes Unternehmen, um Plattform und Developer Experience, dazu um Code-Reviews für die Frontend- und Backend-Teams. Fast alles davon mache ich inzwischen mit KI-Agenten.</p>
+      <p>Deshalb biete ich beides an: wie ein Team mit KI arbeitet und wie seine Pipeline dazu passt. Was ich empfehle, habe ich vorher selbst ausprobiert und gemessen. Ich verkaufe keine Lizenzen und bin an keinen Hersteller gebunden.</p>
     </section>
 
     <section>
@@ -333,12 +340,13 @@
       <details><summary>Setzt du auch um?</summary><p>Nein, bewusst nicht. Ich konzipiere, empfehle und prüfe. Euer Team setzt um, so bleibt das Wissen im Haus.</p></details>
       <details><summary>Welche KI-Werkzeuge empfiehlst du?</summary><p>Das hängt von euren Daten und eurem Budget ab. Ich arbeite selbst mit Claude, die Prinzipien gelten genauso für ChatGPT, Copilot und andere. Ich verkaufe keine Lizenzen.</p></details>
       <details><summary>Brauchen wir Vorerfahrung?</summary><p>Nein. Der Vortrag startet bei den Grundlagen. Wer schon weiter ist, steigt bei Agenten und Automatisierung ein.</p></details>
+      <details><summary>Wie viel Zeit hast du?</summary><p>Ich berate neben meiner Festanstellung und nehme deshalb nur wenige Aufträge gleichzeitig an. Termine stimmen wir im Erstgespräch ab.</p></details>
       <details><summary>Wie läuft die Abrechnung?</summary><p>Zum Fixpreis, den Umfang legen wir vorher fest. Als Kleinunternehmer gemäß § 19 UStG weise ich keine Umsatzsteuer aus.</p></details>
     </section>
 
     <section class="end" id="kontakt">
       <h2>Zwei Sätze reichen für den Anfang.</h2>
-      <p>Schreib mir, wo ihr steht und was ihr vorhabt. Ich melde mich mit einem Terminvorschlag für ein kostenloses Erstgespräch.</p>
+      <p>Schreibt mir, wo ihr steht und was ihr vorhabt. Ich melde mich mit einem Terminvorschlag für ein kostenloses Erstgespräch.</p>
       <a class="big" href="mailto:kontakt@tegrovio.de?subject=Anfrage%20Erstgespr%C3%A4ch">kontakt@tegrovio.de</a>
     </section>
 

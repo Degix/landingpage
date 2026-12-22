@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>KI-Setup und Impulsvortrag für Softwareteams | Tegrovio</title>
-  <meta name="description" content="Impulsvortrag und KI-Setup für Softwareteams, dazu Pipeline- und DevEx-Review. Konzept, Empfehlung und Review von einem Entwickler. Remote, zum Fixpreis." />
+  <meta name="description" content="Impulsvortrag und KI-Setup für Softwareteams, dazu Pipeline-Review. Konzept, Empfehlung und Review von einem Entwickler. Remote, zum Fixpreis." />
   <meta name="robots" content="index,follow" />
   <meta name="theme-color" content="#F6F2EA" />
   <link rel="canonical" href="https://www.tegrovio.de/" />
@@ -15,7 +15,7 @@
 
   <meta property="og:title" content="KI-Setup und Impulsvortrag für Softwareteams | Tegrovio" />
   <meta property="og:site_name" content="Tegrovio" />
-  <meta property="og:description" content="Ein Vortrag für das ganze Team oder ein KI-Setup als Konzept, mit Review nach vier Wochen. Dazu Pipeline- und DevEx-Review. Euer Team setzt um." />
+  <meta property="og:description" content="Ein Vortrag für das ganze Team oder ein KI-Setup als Konzept, mit Review nach vier Wochen. Dazu Pipeline-Review. Euer Team setzt um." />
   <meta property="og:image" content="https://www.tegrovio.de/og-tegrovio-1200x630.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -46,7 +46,7 @@
         "@type": "ProfessionalService",
         "@id": "https://www.tegrovio.de/#business",
         "name": "Tegrovio",
-        "description": "Impulsvortrag und KI-Setup für Softwareteams, Pipeline- und DevEx-Review. Konzeption, Empfehlung und Review, remote.",
+        "description": "Impulsvortrag und KI-Setup für Softwareteams, Pipeline-Review. Konzeption, Empfehlung und Review, remote.",
         "url": "https://www.tegrovio.de/",
         "email": "kontakt@tegrovio.de",
         "logo": "https://www.tegrovio.de/apple-touch-icon.png",
@@ -158,8 +158,10 @@
   .two li { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: .97rem; }
 
   .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .nums b { font-family: var(--serif); font-weight: 400; font-size: clamp(2.4rem, 5vw, 3.6rem); letter-spacing: -.02em; line-height: 1; display: block; }
+  .nums b { font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 3.6vw, 2.9rem); letter-spacing: -.02em; line-height: 1; display: block; }
   .nums span { font-size: .93rem; color: var(--muted); display: block; margin-top: 8px; }
+  .lead { margin-bottom: 32px; max-width: 34em; font-size: 1.08rem; color: #36342E; }
+  .nums b { white-space: nowrap; }
   .note { margin-top: 28px; max-width: 36em; color: #36342E; }
 
   .result { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; align-items: start; }
@@ -246,10 +248,21 @@
     <section>
       <div class="sec-head"><h2>Wo es meistens hakt</h2></div>
       <div class="who">
-        <div><h3>„Alle haben einen KI-Zugang, aber jede Person promptet für sich.“</h3><span class="mono">So gehe ich das an</span><p>Eine gemeinsame Kontextdatei und feste Routinen, damit gute Ergebnisse nicht in einem einzelnen Chatfenster bleiben.</p></div>
-        <div><h3>„Die KI weiß heute nicht mehr, was wir gestern entschieden haben.“</h3><span class="mono">So gehe ich das an</span><p>Ein Gedächtnis im eigenen Repo, das Entscheidungen und ihre Gründe behält. Schlichtes Markdown, kein neues Werkzeug.</p></div>
+        <div><h3>„Alle haben einen KI-Zugang, aber jede Person promptet für sich.“</h3><span class="mono">So gehe ich das an</span><p>Gemeinsame Vorgaben für die KI und feste Routinen, damit gute Ergebnisse nicht in einem einzelnen Chatfenster bleiben.</p></div>
+        <div><h3>„Die KI weiß heute nicht mehr, was wir gestern entschieden haben.“</h3><span class="mono">So gehe ich das an</span><p>Ein Projektgedächtnis, das Entscheidungen und ihre Gründe behält. Einfache Textdateien neben eurem Code, kein neues Werkzeug.</p></div>
         <div><h3>„Die Pipeline ist langsam, und niemand fasst sie gern an.“</h3><span class="mono">So gehe ich das an</span><p>Ich sehe mir Pipeline und Entwickleralltag an und liefere priorisierte Empfehlungen, die euer Team selbst umsetzt.</p></div>
       </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><h2>Was ich empfehle, nutze ich selbst</h2><span class="mono">Stand Dezember 2026</span></div>
+      <p class="lead"><a href="https://brewmind.app">BrewMind</a> ist meine eigene App. KI-Agenten entwickeln sie, vom Feature über Tests und Datenbank bis zum Store-Eintrag. Ich gebe Ziele und Regeln vor und entscheide, was live geht.</p>
+      <div class="nums">
+        <div><b>5 Monate</b><span>vom Start des Neuaufbaus bis in den App Store, neben der Festanstellung</span></div>
+        <div><b>870+</b><span>übernommene Änderungen seit Juli 2026</span></div>
+        <div><b>950</b><span>Dateien mit automatischen Tests, gerundet</span></div>
+      </div>
+      <p class="note">Meine wichtigste Erkenntnis: Gute Ergebnisse hängen an klaren Vorgaben und am richtigen Kontext. BrewMind ist ein Soloprojekt, die Prinzipien übertrage ich auf Teams.</p>
     </section>
 
     <section id="angebot">
@@ -268,16 +281,16 @@
           <span class="no">02</span>
           <div>
             <h3>KI-Setup für euer Team</h3>
-            <p>Ich sehe mir an, wie ihr arbeitet, und konzipiere das Setup passend zu euren Abläufen. Euer Team setzt um, nach vier Wochen prüfe ich den Stand.</p>
+            <p>Ich sehe mir an, wie ihr arbeitet, und konzipiere das Setup passend zu euren Abläufen. Euer Team setzt um, vier Wochen später prüfe ich den Stand.</p>
             <ul><li>Bestandsaufnahme im Gespräch</li><li>Konzept als umsetzbares Dokument</li><li>Regeln: welche Daten in die KI dürfen, was es kosten darf</li><li>Review nach vier Wochen</li></ul>
           </div>
-          <div class="price"><b>1.900 €</b><span>Fixpreis, vier Wochen</span></div>
+          <div class="price"><b>1.900 €</b><span>Fixpreis, inklusive Review</span></div>
         </div>
         <div class="rung">
           <span class="no">03</span>
           <div>
-            <h3>Pipeline- und DevEx-Review</h3>
-            <p>Ich prüfe eure CI/CD-Pipeline und den Weg vom Commit bis zum Release, also die Developer Experience (kurz DevEx). Ihr bekommt priorisierte Empfehlungen, euer Team setzt um.</p>
+            <h3>Pipeline-Review</h3>
+            <p>Ich prüfe eure Build-Pipeline und den Weg einer Änderung vom Code bis zum Release: Wo wartet euer Team, wo geht etwas schief? Ihr bekommt priorisierte Empfehlungen, euer Team setzt um.</p>
             <ul><li>Durchsicht von Pipeline und Abläufen</li><li>Befunde nach Wirkung sortiert</li><li>Empfehlungen als Dokument</li><li>Termin zur Besprechung</li></ul>
           </div>
           <div class="price"><b class="open">nach Umfang</b><span>Fixpreis nach dem Erstgespräch</span></div>
@@ -286,7 +299,7 @@
     </section>
 
     <section>
-      <div class="sec-head"><h2>Am Ende stehen Dateien im Repo</h2><span class="mono">Auszug aus meinem eigenen Projekt</span></div>
+      <div class="sec-head"><h2>Am Ende habt ihr Dateien, die euch gehören</h2><span class="mono">Auszug aus meinem eigenen Projekt</span></div>
       <div class="result">
         <dl>
           <dt>Kurze Regeln statt langer Handbücher</dt>
@@ -312,26 +325,16 @@
     </section>
 
     <section>
-      <div class="sec-head"><h2>Mein eigenes Setup in Zahlen</h2><span class="mono">Stand Oktober 2026</span></div>
-      <div class="nums">
-        <div><b>300+</b><span>Notizen im Projektgedächtnis, versioniert mit Git</span></div>
-        <div><b>10</b><span>Agenten mit festen Rollen</span></div>
-        <div><b>5×</b><span>mehr Arbeit an Agenten delegiert, nach drei Wochen gemessen</span></div>
-      </div>
-      <p class="note">Die Zahlen stammen aus <a href="https://brewmind.app">BrewMind</a>, meiner eigenen App, die ich mit KI-Agenten baue. Was ich empfehle, läuft dort jeden Tag. Es ist ein Soloprojekt, die Prinzipien übertrage ich auf Teams.</p>
-    </section>
-
-    <section>
       <div class="sec-head"><h2>Bisherige Aufträge</h2></div>
       <div class="log">
-        <div><span class="mono">2026</span><p><b>Automationen abgesichert.</b> Betriebskonzept für fünf Automationen eines mittelständischen Unternehmens. 10 Risiken benannt, 6 davon hoch. Die Geschäftsführung hat das Konzept abgenommen.</p></div>
+        <div><span class="mono">2026</span><p><b>Automationen abgesichert.</b> Betriebskonzept für fünf Automationen eines Startups. 10 Risiken benannt, 6 davon hoch. Die Geschäftsführung hat das Konzept abgenommen.</p></div>
         <div><span class="mono">2026</span><p><b>Impulsvortrag „KI im Arbeitsalltag“.</b> Für ein Softwareunternehmen, im internen Wissensformat.</p></div>
       </div>
     </section>
 
     <section class="about">
       <div class="sec-head"><h2>Wer dahintersteht</h2></div>
-      <p>Ich bin seit 2011 Softwareentwickler. In der Festanstellung kümmere ich mich um CI/CD-Standards für ein ganzes Unternehmen, um Plattform und Developer Experience, dazu um Code-Reviews für die Frontend- und Backend-Teams. Fast alles davon mache ich inzwischen mit KI-Agenten.</p>
+      <p>Ich bin seit 2011 Softwareentwickler. In der Festanstellung kümmere ich mich um CI/CD-Standards für ein ganzes Unternehmen, um Plattform und Developer Experience, dazu um Code-Reviews aller Art, egal ob Frontend oder Backend. Dabei arbeite ich fast durchgehend mit KI-Agenten. Sie prüfen Änderungen schon vor dem Merge Request, danach reviewe ich selbst.</p>
       <p>Deshalb biete ich beides an: wie ein Team mit KI arbeitet und wie seine Pipeline dazu passt. Was ich empfehle, habe ich vorher selbst ausprobiert und gemessen. Ich verkaufe keine Lizenzen und bin an keinen Hersteller gebunden.</p>
     </section>
 
@@ -340,6 +343,7 @@
       <details><summary>Setzt du auch um?</summary><p>Nein, bewusst nicht. Ich konzipiere, empfehle und prüfe. Euer Team setzt um, so bleibt das Wissen im Haus.</p></details>
       <details><summary>Welche KI-Werkzeuge empfiehlst du?</summary><p>Das hängt von euren Daten und eurem Budget ab. Ich arbeite selbst mit Claude, die Prinzipien gelten genauso für ChatGPT, Copilot und andere. Ich verkaufe keine Lizenzen.</p></details>
       <details><summary>Brauchen wir Vorerfahrung?</summary><p>Nein. Der Vortrag startet bei den Grundlagen. Wer schon weiter ist, steigt bei Agenten und Automatisierung ein.</p></details>
+      <details><summary>Was brauchst du von uns?</summary><p>Eine feste Ansprechperson, die entscheiden kann. Die Termine legen wir zu Beginn gemeinsam fest, so bleibt der Aufwand für euch überschaubar.</p></details>
       <details><summary>Wie viel Zeit hast du?</summary><p>Ich berate neben meiner Festanstellung und nehme deshalb nur wenige Aufträge gleichzeitig an. Termine stimmen wir im Erstgespräch ab.</p></details>
       <details><summary>Wie läuft die Abrechnung?</summary><p>Zum Fixpreis, den Umfang legen wir vorher fest. Als Kleinunternehmer gemäß § 19 UStG weise ich keine Umsatzsteuer aus.</p></details>
     </section>
